@@ -11,6 +11,8 @@ up and run it without rediscovering the mistakes.
 |---|---|---|
 | [`skills/denote-daily-support-triage`](skills/denote-daily-support-triage/SKILL.md) | Weekday customer-complaint triage: read the support mailbox, the user-chat inbox and an order-feedback sheet, reply to customers in a natural human tone, log manual-handling items (cancellations, refunds, billing checks) into a triage table, and on Fridays add a weekly feedback summary aimed at reducing cancellations and refunds. | Mon–Fri 10:00 |
 | [`skills/threads-daily-prompt`](skills/threads-daily-prompt/SKILL.md) | Daily topic picks for a Threads column sharing AI image prompts: find 3 trending, reproducible photo-restyle plays from real social posts, save them as inspirations only (never write the post). | Daily morning |
+| [`skills/social-content-replica`](skills/social-content-replica/SKILL.md) | Social marketing replication: save imitable social content as inspirations, replicate it in a benchmark account's tone with real numbers from your own data, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu. | On demand |
+| [`skills/shorts-production`](skills/shorts-production/SKILL.md) | Produce a YouTube Short from verified product picks: verify in ad libraries, write a listicle script, download ad demo clips, generate on-camera presenter segments, assemble locally with ffmpeg, iterate to an approved cut, ship a publish pack. | On demand |
 
 ## How to use
 
