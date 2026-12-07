@@ -20,8 +20,12 @@ adapt the account, language and format to your own column.
 | `INSPIRATION_STORE` | Where inspirations are saved | A social content workbench (space slug `she-mei-nei-rong-gong-zuo-tai`), `addinspiration` action, `product_id` for this account |
 | `AUDIENCE` | Who reads the column | Chinese-speaking AI art / design lovers and creators |
 | `POSTED_STYLES` | Styles already posted (avoid repeating) | Headshots, dolls, retro magazine collage, frame design, hand-drawn homepage, black-blue line collage, high-end posters, four-mood styles, GTA6 posters, split posters |
-| `PREFERRED_REGIONS` | Where sources should come from | US / Europe, Hong Kong, Taiwan and similar developed regions |
-| `AVOID_REGIONS` | Regions not to use as primary sources | India / South Asia |
+| `PREFERRED_REGIONS` | Optional audience-market preference | Set from the user’s target audience; no default exclusion |
+| `AVOID_REGIONS` | Optional explicit editorial scope | Empty unless supplied by the user |
+
+## Execution scope
+
+Schedules below are examples, not installed automations. Run once unless recurring execution is requested; confirm timezone and successful scheduler creation. Configure destinations and action scope first. Without authorization to send or save, deliver drafts/proposed records instead. Verify writes before reporting success.
 
 ## Schedule
 
@@ -51,8 +55,7 @@ evidence must come from the platform post, never from a blog's retelling.
 
 Don't pick posts that are too recognisable: signature viral posts by
 well-known creators in the same language circle make the account look like it
-is copying. Prefer plays by Western creators (different language and circle,
-so naturally low recognisability) or smaller Hong Kong / Taiwan creators.
+is copying. Prefer a distinct, adaptable visual mechanism rather than reproducing a signature composition; unfamiliar geography does not itself make copying original.
 Precedent: a cinematic colour-grading post by a well-known creator in the same
 Chinese-language circle was rejected for this reason.
 
@@ -64,11 +67,7 @@ stored under a different post also doesn't get saved again.
 
 ## Region preference
 
-Sources should mainly come from creators / posts in the US, Europe, Hong Kong,
-Taiwan and similar developed regions; don't use India / South-Asia-region
-accounts as primary sources. Other regions count only when the play has
-clearly spread in the US / Europe / Hong Kong / Taiwan and you can find an
-original post from there — save that one first.
+Use configured audience-market preferences only. Do not infer a creator’s location from their name or appearance. An unknown region is unknown, not a disqualification unless verified geography is essential to the request.
 
 ## Step 1: Find trends
 

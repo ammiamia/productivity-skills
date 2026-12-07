@@ -1,51 +1,34 @@
-# productivity-skills
+# Productivity Skills
 
-Reusable scheduled-task skills, distilled from real daily work. Each skill is
-a complete, self-contained playbook for one recurring job: what it does, what
-to configure, and the rules learned the hard way — so another AI can pick it
-up and run it without rediscovering the mistakes.
+从实际内容制作、SEO、设计与客服工作中提炼的可复用 AI 工作流。可供支持 SKILL.md 的智能体加载，也可将文件直接交给其他 AI 阅读。
 
-## Skills
+## 使用
 
-| Skill | What it does | Schedule |
-|---|---|---|
-| [`skills/denote-daily-support-triage`](skills/denote-daily-support-triage/SKILL.md) | Weekday customer-complaint triage: read the support mailbox, the user-chat inbox and an order-feedback sheet, reply to customers in a natural human tone, log manual-handling items (cancellations, refunds, billing checks) into a triage table, and on Fridays add a weekly feedback summary aimed at reducing cancellations and refunds. | Mon–Fri 10:00 |
-| [`skills/threads-daily-prompt`](skills/threads-daily-prompt/SKILL.md) | Daily topic picks for a Threads column sharing AI image prompts: find 3 trending, reproducible photo-restyle plays from real social posts, save them as inspirations only (never write the post). | Daily morning |
-| [`skills/social-content-replica`](skills/social-content-replica/SKILL.md) | Social marketing replication: save imitable social content as inspirations, replicate it in a benchmark account's tone with real numbers from your own data, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu. | On demand |
-| [`skills/shorts-production`](skills/shorts-production/SKILL.md) | Produce a YouTube Short from verified product picks: verify in ad libraries, write a listicle script, download ad demo clips, generate on-camera presenter segments, assemble locally with ffmpeg, iterate to an approved cut, ship a publish pack. | On demand |
+复制需要的完整 skill 目录；先配置自己的产品事实、目标渠道、素材和工具。工具不可用时如实说明，不模拟调用结果。定时任务仅在明确请求时创建；文案制作不自动授权发送、发布或退款。示例账号、时间和风格不是新任务的默认授权。
 
-## How to use
+## 技能目录
 
-1. Copy the skill folder you want into your agent's skills directory.
-2. Fill in the **Configuration** table at the top of its `SKILL.md` — every
-   placeholder (`SUPPORT_MAILBOX_URL`, `CHAT_INBOX_URL`, `TRIAGE_TABLE_URL`,
-   …) must point at your own accounts, inboxes and tables. The examples in
-   the docs are from a real deployment (Denote + Threads `@ammiamia_`); they
-   show the shape, not your data.
-3. Create the scheduled task with the schedule in the skill, using your
-   agent's scheduler, and point it at the skill's instructions.
-4. Let the first run happen while you watch: check its replies and its table
-   entries before trusting it unattended.
+| Skill | 用途 |
+|---|---|
+| [denote-daily-support-triage](skills/denote-daily-support-triage/SKILL.md) | Daily customer-complaint triage for a SaaS product — read the support mailbox, the user-chat inbox and an order-feedback sheet every weekday morning, reply to customers in a natural, human tone, log anything needing manual handling (cancellations, refunds, billing checks) into a triage table, and on Fridays add a weekly feedback summary aimed at reducing cancellations and refunds. |
+| [evidence-led-social-marketing](skills/evidence-led-social-marketing/SKILL.md) | Research advertising creative signals and draft varied social posts with traceable claims and product relevance. |
+| [native-subtitle-quote-image](skills/native-subtitle-quote-image/SKILL.md) | Create video quote collages from real frames, preserving burned-in subtitles or explicitly labeling reviewed drawn subtitles. |
+| [page-seo-checker](skills/page-seo-checker/SKILL.md) | Audit existing SEO content or rendered pages for metadata, content, links, localization and factual consistency. |
+| [page-seo-generator](skills/page-seo-generator/SKILL.md) | Research and write product landing pages or free-tool pages from verified product facts and an approved page structure. |
+| [page-seo-generator-i18n](skills/page-seo-generator-i18n/SKILL.md) | Localize approved SEO pages while preserving facts, metadata decisions and correct language routes. |
+| [purple-saas-visuals](skills/purple-saas-visuals/SKILL.md) | Create minimal lavender SaaS illustrations with soft white UI cards and restrained depth. |
+| [seo-image-generator](skills/seo-image-generator/SKILL.md) | Plan and create product-page illustrations, choosing editable UI graphics or generated imagery according to the claim. |
+| [shorts-production](skills/shorts-production/SKILL.md) | Produce evidence-backed ecommerce Shorts with verified picks, synchronized presenter audio, subtitles and a publish pack. |
+| [social-content-replica](skills/social-content-replica/SKILL.md) | Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original. |
+| [threads-daily-prompt](skills/threads-daily-prompt/SKILL.md) | Daily topic picks for a Threads column that shares AI image prompts — find 3 trending, reproducible photo-restyle plays from real social posts each morning, save them as inspirations only (never write the post), and report one line per pick. |
 
-## Principles these skills share
+## 选择与边界
 
-- **Read the whole thread before replying.** Never ask for information the
-  customer already gave, never resend steps already sent.
-- **Templates are policy, not copy-paste text.** Every reply is written fresh
-  from context; short, direct, and aimed at solving the problem.
-- **Never promise** a refund, cancellation or restored entitlement before
-  verification, and never ask for a full card number — payment email and card
-  last 4 only.
-- **One row per user, earliest occurrence only.** Repeated reports from the
-  same user collapse into one entry with a note like `(4 reports, latest
-  contact 2026-12-01)`.
-- **Replying without logging is a miss.** Anything needing manual handling is
-  recorded in the triage table in the same run as the reply.
+- 已给参考帖子 → social-content-replica；需要从近期广告信号找新角度 → evidence-led-social-marketing。
+- 做成片 → shorts-production；做真实视频字幕截图拼图 → native-subtitle-quote-image。
+- 写页面、检查页面、本地化和配图分别使用对应 SEO skill；无需一次加载全部。
+- purple-saas-visuals 是指定风格，不覆盖其他品牌视觉。
 
-## Contributing
+## 本次整理依据
 
-Add a skill by copying an existing folder's structure: a `SKILL.md` with
-frontmatter (`name`, `description`), a Configuration table, a Schedule
-section, the rules, and the report format. Keep user-specific URLs and
-accounts as placeholders — no real inboxes, doc links or customer data in
-this repo.
+见 [审阅记录](AUDIT.md)。本仓库不包含私人聊天、客户记录、凭据、人物参考照片或原始项目部署身份。

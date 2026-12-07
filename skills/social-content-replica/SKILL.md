@@ -109,13 +109,11 @@ the `threads-daily-prompt` skill for sourcing.
 Only three: 草稿 / 已发布 / 已回收数据. Switching a record to 已发布 must
 ask for the published post's link to backfill it.
 
-## Gotcha: link masking
+## Environment-specific link handling
 
-The generation backend used by the workbench refuses any prompt containing
-the literal string of the product domain (e.g. `denote.net`; the bare product
-name is fine). Fix: mask all links to placeholders **before** generation and
-restore them byte-for-byte afterwards, with one auto-retry on failure. If a
-generation fails with an opaque error, check for a blocked literal first.
+Some workbenches require protecting URLs during text transformation. Use reversible placeholders only for documented formatting requirements; restore links exactly and preserve existing query parameters when adding UTM values. Do not infer domain blocking from an opaque error or mask content to bypass a provider restriction. Inspect the actual error and stop after a bounded retry.
+
+Publishing and external record writes follow the user's task authorization. A draft is not a published post; mark published only after verifying the returned or supplied permalink. Respect attribution requirements even when editorial source links are kept in metadata. Do not force a number into a post lacking relevant verified data.
 
 ## Report
 

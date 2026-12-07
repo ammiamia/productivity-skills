@@ -19,6 +19,10 @@ A scheduled task that handles customer complaints every weekday morning, so noth
 | `PRODUCT_NAME` | Your product | Denote |
 | `TEST_ACCOUNTS` | Accounts that are your own testing | e.g. a conversation named after yourself |
 
+## Execution scope
+
+Schedules below are examples, not installed automations. Run once unless recurring execution is requested; confirm timezone and successful scheduler creation. Configure destinations and action scope first. Without authorization to send or save, deliver drafts/proposed records instead. Verify writes before reporting success.
+
 ## Schedule
 
 - **When:** Monday–Friday, 10:00 local time.
@@ -27,7 +31,7 @@ A scheduled task that handles customer complaints every weekday morning, so noth
 
 ## Sources (only process what is new since the last run)
 
-Keep a watermark (last processed time / ID) in the task's hidden working files so nothing is handled twice.
+Keep durable per-item state keyed by source ID: read, reply confirmed, triage logged. Advance a source watermark only after all fetched items are accounted for. On partial failure resume the incomplete step; verify sent history before retrying an uncertain send. Unread status alone is not a reliable processing ledger.
 
 1. **Support mailbox** (`SUPPORT_MAILBOX_URL`) — read unread mail. Open it in the user's own browser, where the account is already signed in.
 2. **Chat inbox** (`CHAT_INBOX_URL`) — handle unhandled / unreplied conversations. The entry link is just an entry point; process the whole inbox, not one conversation.
@@ -49,8 +53,8 @@ Keep a watermark (last processed time / ID) in the task's hidden working files s
 Anything needing real backend action — actual cancellation, actual refund, billing investigation, account lookup, feature request, security report — goes into the triage table (`TRIAGE_TABLE_URL`) **in the same run, right after replying**. Replying without logging is a miss.
 
 - Columns: user email, reason, extra info provided (card last 4), action needed (cancel subscription / refund), email time, link.
-- Only fill empty cells or append new rows at the end. Never overwrite what is already filled.
-- **One row per user, earliest occurrence only.** The same user may report from mail, chat and the feedback sheet — record only the earliest one. If they reported many times, add a note after the email, e.g. `user@example.com (4 reports, latest contact 2026-12-01)`. Reason follows the earliest report; if the latest report adds key new information (e.g. "will file a dispute within 48 hours"), append half a sentence to the reason.
+- Preserve existing cells. Append a linked update/comment for new evidence; if unavailable, append a linked follow-up row rather than overwriting prior information.
+- **One row per user and unresolved issue.** Merge repeated reports of the same issue, retaining the earliest timestamp; keep unrelated new issues separate. The same user may report from mail, chat and the feedback sheet — record only the earliest one. If they reported many times, add a note after the email, e.g. `user@example.com (4 reports, latest contact 2026-12-01)`. Reason follows the earliest report; if the latest report adds key new information (e.g. "will file a dispute within 48 hours"), append half a sentence to the reason.
 - In the original channel, send only a short holding reply (for refund/cancel: reason + payment email + card last 4), saying it is escalated for manual review. Promise no outcome and no timeline.
 
 ## Friday add-on: weekly feedback summary
