@@ -18,3 +18,5 @@ Configure audience, language, brand, actual product capabilities, approved prese
 The edit manifest should record clip sources, in/out times, speed, audio selection, crop, captions and output settings. Keep evidence and source attribution even when a supplier name is omitted from public copy by editorial preference. Approved timing, presenter and CTA choices remain in force unless changed by the user.
 
 Uploading is separate from producing a publish pack. If upload is authorized, verify the resulting URL before marking the workbench record as published.
+
+For repeatable local assembly and caption overlap checks, use the [bundled rendering tools](references/rendering.md).

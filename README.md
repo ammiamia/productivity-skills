@@ -32,3 +32,14 @@
 ## 本次整理依据
 
 见 [审阅记录](AUDIT.md)。本仓库不包含私人聊天、客户记录、凭据、人物参考照片或原始项目部署身份。
+
+## 持续维护
+
+相关任务开始同步，完成后仅沉淀已验证的经验。常规改进自动提交，重大变化走 draft PR。详细边界、新机器接入和失败恢复见 [维护流程](MAINTENANCE.md)。
+
+```bash
+python scripts/skills_repo.py sync
+python scripts/skills_repo.py check
+```
+
+视频字幕和短视频技能已附可运行脚本；具体依赖、输入格式和限制见各技能的 references。CI 自动检查结构，不代替实际视听和语义检查。

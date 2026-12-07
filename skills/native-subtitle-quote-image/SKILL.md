@@ -18,4 +18,4 @@ Choose a hero with clear expression/action and intact subject. In script mode us
 
 Inspect each final image at full size and as a thumbnail: complete text, stable frame, correct order, intact face, no UI, correct mode label and no excess gaps. After three unsuccessful corrections, choose a better segment or report the limit.
 
-Deliver individual images, manifest, contact sheet and checks actually performed. Preserve previous outputs. Missing permissions, inaccessible source or absent burned-in subtitles must be resolved rather than bypassed. Tool choice is host-specific; this portable edition does not bundle the local renderer.
+Deliver individual images, manifest, contact sheet and checks actually performed. Preserve previous outputs. Missing permissions, inaccessible source or absent burned-in subtitles must be resolved rather than bypassed. A portable renderer is bundled; see [renderer usage](references/renderer.md) and [visual layout](references/visual-style.md).
