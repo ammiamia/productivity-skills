@@ -1,6 +1,6 @@
 ---
 name: social-content-replica
-description: Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original.
+description: Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original. Includes the spec to build the workbench itself from scratch.
 ---
 
 # Social Content Replica
@@ -22,6 +22,17 @@ real numbers from your own data, never invented ones.
 | `TONE_EXEMPLAR` | Your own published post that sets the tone standard | The Pushscroll post (see Tone below) |
 | `X_CHAR_LIMIT` | Free X account limit | 280 chars; target ~230 weighted chars or fewer (URL counts 23, emoji / CJK count 2) |
 | `DATA_SOURCE` | Where post numbers must come from | Your own data panel / Brand Library |
+
+## Set up your own workbench
+
+If you don't have a workbench yet, build one first — the full spec is in
+`references/workbench-setup.md`: four modules (records, inspirations, cases,
+products), the data model, the action interface, and the UI behaviours that
+make the workflow work. Any AI that can build a small database-backed web app
+can build it from that file, in any stack. Start empty: add your own product,
+your benchmark accounts, and your own tone exemplar (a post you published
+that sets the standard). The rest of this skill is the operating manual once
+the workbench exists.
 
 ## Inspiration library
 
