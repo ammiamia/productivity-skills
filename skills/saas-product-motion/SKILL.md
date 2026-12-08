@@ -9,6 +9,7 @@ Turn a verified product workflow into a clear visual story: context, meaningful 
 
 ## Reuse entry points
 
+- For every production or substantial remake, use [production-contract.md](references/production-contract.md): evidence/shot/continuity records, reusable motion code and an exported-video audit. These are internal production aids, not extra user approval steps.
 - New feature or reference-led remake: read [reference-to-shot.md](references/reference-to-shot.md) before designing the sequence.
 - Feedback such as “flat”, “rough”, “too empty”, “slideshow” or “noisy”: read [polish-and-review.md](references/polish-and-review.md) and diagnose the cause before changing styles.
 - Look for project-local brand and review notes. Preserve approved choices; distinguish rejected directions, partially approved versions and unreviewed proposals. Brand-specific preferences are not universal design rules.

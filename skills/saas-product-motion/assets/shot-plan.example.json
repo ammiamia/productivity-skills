@@ -1,0 +1,14 @@
+{
+  "example_only": true,
+  "description": "Synthetic planning example. Replace product, evidence and timing; do not render these claims as real data.",
+  "deliverable": {"aspect":"16:9","fps":30,"frames":300,"audio":"quiet music or silent, according to the brief"},
+  "evidence": [{"id":"result-source","type":"required product evidence","claim":"A verified result can be selected and inspected","status":"unverified; obtain source before production"}],
+  "objects": {"result-a":{"asset":"project-owned result asset","evidence":"result-source"}},
+  "shots": [
+    {"frames":[0,100],"purpose":"Establish results and select one","focus":"result-a","entry":[0,22],"action_at":65,"read":[22,65],"exit":[72,100],"continuity":"result-a survives at its last screen position"},
+    {"frames":[100,220],"purpose":"Reveal the selected result's verified detail","focus":"result-a","entry":[100,124],"read":[124,195],"exit":[195,220],"continuity":"same result-a asset and data, larger framing; other results leave","information_beats":[135,165],"hold_reason":"Read actual fields shown at each beat"},
+    {"frames":[220,300],"purpose":"Close or reconnect to results for a loop","entry":[220,242],"read":[242,300],"continuity":"choose an explicit brand close or a tested return; do not label a non-loop as seamless"}
+  ],
+  "exclusions": [],
+  "review": {"technical":"pending","frames":"pending","normal_speed":"pending","listening":"pending","aesthetic_acceptance":"pending"}
+}
