@@ -10,6 +10,7 @@
 
 | Skill | 用途 |
 |---|---|
+| [saas-product-motion](skills/saas-product-motion/SKILL.md) | Plan and create SaaS UI feature animations with purposeful camera movement, transitions and readable emphasis for website heroes. |
 | [denote-daily-support-triage](skills/denote-daily-support-triage/SKILL.md) | Daily customer-complaint triage for a SaaS product — read the support mailbox, the user-chat inbox and an order-feedback sheet every weekday morning, reply to customers in a natural, human tone, log anything needing manual handling (cancellations, refunds, billing checks) into a triage table, and on Fridays add a weekly feedback summary aimed at reducing cancellations and refunds. |
 | [evidence-led-social-marketing](skills/evidence-led-social-marketing/SKILL.md) | Research advertising creative signals and draft varied social posts with traceable claims and product relevance. |
 | [native-subtitle-quote-image](skills/native-subtitle-quote-image/SKILL.md) | Create video quote collages from real frames, preserving burned-in subtitles or explicitly labeling reviewed drawn subtitles. |
