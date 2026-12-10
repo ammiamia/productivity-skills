@@ -46,6 +46,8 @@ For raster content, target at least the rendered CSS dimensions multiplied by th
 
 Prefer user-provided original assets or the corresponding public product page/CDN original where accessible and appropriate to use. Confirm product identity, source URL and original dimensions. Do not copy unrelated competitor branding, data or imagery merely to fill a slot. If a source cannot be accessed, disclose the gap rather than claiming it was inspected. Retain locally available source assets for reproducible builds; avoid depending on expiring remote image URLs.
 
+When embedding raster assets in SVG, detect the actual image format from the file bytes and use the matching data-URI MIME type; filenames and URL extensions may be misleading. Render the composed SVG to verify the embedded photo appears: valid SVG markup and a successfully loaded outer image do not prove its embedded raster decoded.
+
 If the original cannot be obtained, use another suitable sharp asset, reduce the displayed size, or choose an interface-led composition. Upscaling, CSS sharpening and a larger screenshot export cannot recover missing product detail. Generated substitutes must not masquerade as the real product.
 
 ## Final inspection and delivery
