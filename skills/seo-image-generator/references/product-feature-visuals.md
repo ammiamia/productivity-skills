@@ -32,6 +32,14 @@ Treat these as adjustable starting values. Avoid making a washed-out image darke
 
 Use SVG/HTML/CSS for sharp interface text and charts, embedding original raster photos as needed. Do not flatten the entire UI into a low-resolution bitmap. Give SVG gradients, masks and filters unique IDs per illustration. Keep figures responsive; simplify or reflow details if labels become unreadable on mobile.
 
+### Photo-led compositions and restrained detail
+
+When the approved reference is photo-led, let a large, sharp product or lifestyle photograph carry the color and focal interest. Use a smaller supporting interface panel to explain the action or result. Vary compositions by function rather than repeating the same tilted-card collage. For requests for a more refined finish, first reduce competing elements: thick white photo edges, pronounced tilt, heavy shadows, repeated checkmarks and floating brand strips. Keep meaningful interface states.
+
+Size embedded text against the final page slot, not the SVG export dimensions. A supporting panel should not visually compete with the adjacent section heading or the product subject. As an optional starting point for a 600-unit-wide composition displayed around 540 CSS pixels, try a 20-unit panel heading, 18-unit body, 17-unit secondary label and 24-unit body baseline spacing. These are reference values, not fixed brand rules. Check mobile readability separately; simplify or reflow the panel if proportional scaling makes important text too small. Inspect the rendered result after changing type size, including line breaks, padding and overflow.
+
+Prefer clean original photos without baked-in promotional slogans. Inspect the actual crop: do not leave clipped words, partial captions or awkward subject cuts. If cropping cannot preserve a clean subject at sufficient resolution, replace the source rather than hiding the problem under UI panels.
+
 ## Text and product facts
 
 Inside the image, retain useful interface content: product/store names, metric labels, estimated-value qualifiers, prices, category labels, buttons and saved states. Let the surrounding section heading explain the feature. Do not add top slogans or bottom production captions such as “Illustrative layout” or “supplied product data” as decoration.

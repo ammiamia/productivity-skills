@@ -7,7 +7,7 @@ description: Plan and create product-page illustrations, choosing editable UI gr
 
 Start with approved copy, brand palette, target dimensions, languages and available authorized assets. Each image communicates one action and one result.
 
-For product/feature landing pages using editable UI and product photography, read [the composition and image-quality recipe](references/product-feature-visuals.md). Use its neutral-canvas style when it matches the approved reference; preserve other approved styles. Load local brand preferences before choosing colors or changing a page template.
+For product/feature landing pages using editable UI and product photography, read [the composition and image-quality recipe](references/product-feature-visuals.md), including photo-led refinement and text sizing at the final page scale. Use its neutral-canvas style when it matches the approved reference; preserve other approved styles. Load local brand preferences before choosing colors or changing a page template.
 
 For calculators, charts and product workflows prefer HTML/CSS/SVG with editable text, correct arithmetic and meaningful sample data. Use image generation for photographs or illustrations when available. Do not generate a whole fake UI screenshot with unreadable text. If generation is unavailable, deliver a prompt/specification and state that no image was generated.
 
