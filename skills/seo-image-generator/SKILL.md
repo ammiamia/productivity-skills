@@ -13,7 +13,7 @@ For calculators, charts and product workflows prefer HTML/CSS/SVG with editable 
 
 Use one strong focal point, subordinate comparison detail, restrained borders/shadows and relevant thumbnails. Avoid equal-weight card grids, decorative complexity and repeating the same arrow layout. Use neutral backgrounds with local color accents unless the brand reference says otherwise. Never imply an unverified feature.
 
-Plan asset distribution across the whole page before composing. Reuse the same subject intentionally within a Before / After pair, not as the default image in every section. Check effective crop resolution against rendered size and device pixel ratio; replace undersized screenshot thumbnails with verified original assets rather than enlarging or sharpening them.
+Plan asset distribution across the whole page before composing. Use distinct subjects for distinct media slots and review recent related pages for prominent asset repetition. Reuse a subject when continuity serves the explanation, such as a Before / After pair, or when localizing the same slot with editable labels. If the project requests lower reuse, obtain distinct authorized originals or generate new photos that fit the approved composition. Check effective crop resolution against rendered size and device pixel ratio; replace undersized screenshot thumbnails with verified original assets rather than enlarging or sharpening them.
 
 When style is undecided, establish one representative visual before expanding; reuse existing approval. Inspect the image inside the actual page and on mobile, not only in isolation. Native graphics should reflow instead of shrinking labels beyond readability.
 
