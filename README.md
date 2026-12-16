@@ -20,11 +20,13 @@
 | [purple-saas-visuals](skills/purple-saas-visuals/SKILL.md) | Create minimal lavender SaaS illustrations with soft white UI cards and restrained depth. |
 | [seo-image-generator](skills/seo-image-generator/SKILL.md) | Plan and create product-page illustrations, choosing editable UI graphics or generated imagery according to the claim. |
 | [shorts-production](skills/shorts-production/SKILL.md) | Produce evidence-backed ecommerce Shorts with verified picks, synchronized presenter audio, subtitles and a publish pack. |
+| [social-ad-breakdown](skills/social-ad-breakdown/SKILL.md) | 筛选近期社媒广告，核验数据并制作带 AI 复刻对照的中文拆解短片、封面和发布稿。 |
 | [social-content-replica](skills/social-content-replica/SKILL.md) | Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original. |
 | [threads-daily-prompt](skills/threads-daily-prompt/SKILL.md) | Daily topic picks for a Threads column that shares AI image prompts — find 3 trending, reproducible photo-restyle plays from real social posts each morning, save them as inspirations only (never write the post), and report one line per pick. |
 
 ## 选择与边界
 
+- 做社媒广告拆解、原片与复刻的对比视频或延续爆款灵感系列 → social-ad-breakdown。
 - 已给参考帖子 → social-content-replica；需要从近期广告信号找新角度 → evidence-led-social-marketing。
 - 做成片 → shorts-production；做真实视频字幕截图拼图 → native-subtitle-quote-image。
 - 写页面、检查页面、本地化和配图分别使用对应 SEO skill；无需一次加载全部。
