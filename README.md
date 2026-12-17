@@ -19,6 +19,7 @@
 | [page-seo-generator-i18n](skills/page-seo-generator-i18n/SKILL.md) | Localize approved SEO pages while preserving facts, metadata decisions and correct language routes. |
 | [purple-saas-visuals](skills/purple-saas-visuals/SKILL.md) | Create minimal lavender SaaS illustrations with soft white UI cards and restrained depth. |
 | [seo-image-generator](skills/seo-image-generator/SKILL.md) | Plan and create product-page illustrations, choosing editable UI graphics or generated imagery according to the claim. |
+| [product-video-studio](skills/product-video-studio/SKILL.md) | Build a reusable feature recording library, dedicated UGC presenter and editing patterns for software tutorials, tool roundups and comparisons. |
 | [shorts-production](skills/shorts-production/SKILL.md) | Produce evidence-backed ecommerce Shorts with verified picks, synchronized presenter audio, subtitles and a publish pack. |
 | [social-ad-breakdown](skills/social-ad-breakdown/SKILL.md) | 筛选近期社媒广告，核验数据并制作带 AI 复刻对照的中文拆解短片、封面和发布稿。 |
 | [social-content-replica](skills/social-content-replica/SKILL.md) | Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original. |

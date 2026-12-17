@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Video Studio"
+  short_description: "Build reusable product demos, UGC hosts and social videos"
+  default_prompt: "Use $product-video-studio to plan a product video using reusable recordings and a brand-specific presenter."
