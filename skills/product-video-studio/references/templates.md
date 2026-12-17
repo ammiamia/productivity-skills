@@ -14,6 +14,7 @@
 |---|---|
 |references.csv|按产品、受众、平台、语言、形式、目的匹配参考视频|
 |takes.csv|试片的台词、变量、自然度观察、修复与复用范围|
+|replica.csv|[视频复刻](replica.md)的原片观察、替换依据、目标时间与最终偏差|
 |shots.csv|把口播逐句对齐素材编号、版本、动作和可验证结果|
 |cover-references.csv|真实 YouTube 封面来源、视觉拆解和偏好，按[封面流程](covers.md)收集|
 |covers.csv|记录参考编号、标题、主图、视觉安全区、目标平台裁切和版本|
