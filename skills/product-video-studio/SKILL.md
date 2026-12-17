@@ -1,6 +1,6 @@
 ---
 name: product-video-studio
-description: 为不同软件产品制作 YouTube Shorts、Reels 等推广视频，建立可复用的核心功能录屏库、品牌专属 UGC 主持人和剪辑节奏档案。支持单独建库、补录、角色设计、How-to 教程、同类工具合集、对比、参考视频节奏拆解、UGC 自然度修复、封面模板和发布包。
+description: 为不同软件产品制作 YouTube Shorts、Reels 等推广视频，建立可复用的核心功能录屏库、品牌专属 UGC 主持人和剪辑节奏档案。支持单独建库、补录、角色设计、How-to 教程、同类工具合集、对比、参考视频节奏拆解、UGC 自然度修复、真实 YouTube 封面收藏、拆解与发布包。
 ---
 
 # 产品短视频工作室
@@ -9,7 +9,7 @@ description: 为不同软件产品制作 YouTube Shorts、Reels 等推广视频�
 
 ## 模板入口
 
-先按[私有模板与参考选择](references/templates.md)匹配产品、受众和视频形式。建库或补模板时运行其中的 templates 命令。制作出镜段时使用[人物试片与自然度验收](references/presenter.md)。做封面、标题、描述或发布检查时读取[封面与发布包](references/covers.md)。仅执行本次需要的环节。
+先按[私有模板与参考选择](references/templates.md)匹配产品、受众和视频形式。建库或补模板时运行其中的 templates 命令。制作出镜段时使用[人物试片与自然度验收](references/presenter.md)。封面必须依据真实 YouTube 案例，不自创模板。收集截图、链接或做封面、标题、描述或发布检查时读取[封面与发布包](references/covers.md)。仅执行本次需要的环节。
 
 ## 跨窗口找回项目
 
