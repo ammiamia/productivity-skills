@@ -19,6 +19,7 @@
 | [page-seo-generator-i18n](skills/page-seo-generator-i18n/SKILL.md) | Localize approved SEO pages while preserving facts, metadata decisions and correct language routes. |
 | [purple-saas-visuals](skills/purple-saas-visuals/SKILL.md) | Create minimal lavender SaaS illustrations with soft white UI cards and restrained depth. |
 | [seo-image-generator](skills/seo-image-generator/SKILL.md) | Plan and create product-page illustrations, choosing editable UI graphics or generated imagery according to the claim. |
+| [viral-product-shorts](skills/viral-product-shorts/SKILL.md) | 最新爆款选品视频，核验商品趋势、锁定原选品、按参考节奏剪辑及验收。 |
 | [shorts-production](skills/shorts-production/SKILL.md) | Produce evidence-backed ecommerce Shorts with verified picks, synchronized presenter audio, subtitles and a publish pack. |
 | [social-ad-breakdown](skills/social-ad-breakdown/SKILL.md) | 筛选近期社媒广告，核验数据并制作带 AI 复刻对照的中文拆解短片、封面和发布稿。 |
 | [shopify-store-thread](skills/shopify-store-thread/SKILL.md) | 独立筛选 Shopify 店铺，用户验证插件截图后，输出两条英文 X 案例串推。 |
@@ -29,7 +30,7 @@
 
 - 做社媒广告拆解、原片与复刻的对比视频或延续爆款灵感系列 → social-ad-breakdown。
 - 已给参考帖子 → social-content-replica；需要从近期广告信号找新角度 → evidence-led-social-marketing。
-- 做成片 → shorts-production；做真实视频字幕截图拼图 → native-subtitle-quote-image。
+- 最新爆款选品视频、原选品换剪法 → viral-product-shorts，独立使用。其他成片 → shorts-production；做真实视频字幕截图拼图 → native-subtitle-quote-image。
 - 写页面、检查页面、本地化和配图分别使用对应 SEO skill；无需一次加载全部。
 - purple-saas-visuals 是指定风格，不覆盖其他品牌视觉。
 

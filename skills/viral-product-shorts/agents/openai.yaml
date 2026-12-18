@@ -1,0 +1,4 @@
+interface:
+  display_name: "最新爆款选品视频"
+  short_description: "核验近期商品广告趋势，锁定选品，按真实参考节奏制作竖屏合集"
+  default_prompt: "用 $viral-product-shorts 做一期最新爆款选品视频，先核实商品趋势和实拍，再按本期参考剪辑。"
