@@ -1,0 +1,4 @@
+interface:
+  display_name: "最新爆款带货视频广告拆解"
+  short_description: "从海外实物带货榜找品、核验原帖，剪成小红书单品选品视频"
+  default_prompt: "使用 $tiktok-commerce-breakdown 从美国站近期带货视频中筛出值得分享的实物选题。"

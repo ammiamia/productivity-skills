@@ -10,6 +10,7 @@
 
 | Skill | 用途 |
 |---|---|
+| [tiktok-commerce-breakdown](skills/tiktok-commerce-breakdown/SKILL.md) | 从 TikTok 实物带货榜核验原帖，制作小红书单品选品视频，含独立筛选与剪辑脚本。 |
 | [saas-product-motion](skills/saas-product-motion/SKILL.md) | Plan and create SaaS UI feature animations with purposeful camera movement, transitions and readable emphasis for website heroes. |
 | [denote-daily-support-triage](skills/denote-daily-support-triage/SKILL.md) | Daily customer-complaint triage for a SaaS product — read the support mailbox, the user-chat inbox and an order-feedback sheet every weekday morning, reply to customers in a natural, human tone, log anything needing manual handling (cancellations, refunds, billing checks) into a triage table, and on Fridays add a weekly feedback summary aimed at reducing cancellations and refunds. |
 | [evidence-led-social-marketing](skills/evidence-led-social-marketing/SKILL.md) | Research advertising creative signals and draft varied social posts with traceable claims and product relevance. |
