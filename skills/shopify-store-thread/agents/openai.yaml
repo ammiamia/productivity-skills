@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 店铺案例串推"
+  short_description: "自动筛选 Shopify 增长案例，核对插件截图后写两条英文串推"
+  default_prompt: "用 $shopify-store-thread 找值得拆解的 Shopify 店铺，等我发 Denote 截图后再写英文串推。"
