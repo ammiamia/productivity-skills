@@ -1,6 +1,6 @@
 ---
 name: saas-product-motion
-description: Create and refine SaaS feature promo videos using verified UI, reference-video analysis, camera transitions and information emphasis. Use for website hero demos, product-interface animation, or fixing slideshow feel, flat visuals and noisy music; not ecommerce presenter Shorts.
+description: Create and refine SaaS feature promo videos using verified UI, reference-video analysis, camera transitions and information emphasis. Use for beat-synced UI Shorts, 丝滑剪辑、音乐卡点、交错动效, website hero demos, product-interface animation, or fixing slideshow feel, flat visuals and noisy music; not ecommerce presenter Shorts.
 ---
 
 # SaaS product motion
@@ -8,6 +8,8 @@ description: Create and refine SaaS feature promo videos using verified UI, refe
 Turn a verified product workflow into a clear visual story: context, meaningful action, visible result, user benefit. A skill supplies production judgment, not a rendering engine. Use available Remotion skills for implementation, preview and export; do not copy vendor instructions into this skill. Without a working renderer, deliver a storyboard and disclose that no playable video was produced.
 
 ## Reuse entry points
+
+- For rhythmic edits, overlapping UI movement or music cues, use [rhythm.md](references/rhythm.md) to map audio attacks to editable frame positions and preserve reading time.
 
 - For every production or substantial remake, use [production-contract.md](references/production-contract.md): evidence/shot/continuity records, reusable motion code and an exported-video audit. These are internal production aids, not extra user approval steps.
 - New feature or reference-led remake: read [reference-to-shot.md](references/reference-to-shot.md) before designing the sequence.
