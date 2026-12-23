@@ -1,0 +1,75 @@
+{
+  "title": "How a Bag Brand Shows Pocket Access",
+  "description": "Test two opening shots.",
+  "hashtags": "#Shopify #Shorts",
+  "tags": "shopify, ad creative",
+  "cover": 1.5,
+  "shots": [
+    {
+      "stage": "hook",
+      "video": "example.mp4",
+      "audio": "example.mp4",
+      "video_start": 0,
+      "audio_start": 0,
+      "duration": 1,
+      "line": "Which opening wins?",
+      "source": "https://example.org/bag",
+      "note": "Synthetic test only"
+    },
+    {
+      "stage": "case",
+      "video": "example.mp4",
+      "audio": "example.mp4",
+      "video_start": 1,
+      "audio_start": 1,
+      "duration": 1,
+      "line": "One commuter bag.",
+      "source": "https://example.org/bag",
+      "note": "Synthetic test only"
+    },
+    {
+      "stage": "proof",
+      "video": "example.mp4",
+      "audio": "example.mp4",
+      "video_start": 2,
+      "audio_start": 2,
+      "duration": 1,
+      "line": "Two ad openings.",
+      "source": "https://example.org/bag",
+      "note": "Synthetic test only"
+    },
+    {
+      "stage": "angle",
+      "video": "example.mp4",
+      "audio": "example.mp4",
+      "video_start": 3,
+      "audio_start": 3,
+      "duration": 1,
+      "line": "Watch the side pocket.",
+      "source": "https://example.org/bag",
+      "note": "Synthetic test only"
+    },
+    {
+      "stage": "page",
+      "video": "example.mp4",
+      "audio": "example.mp4",
+      "video_start": 4,
+      "audio_start": 4,
+      "duration": 1,
+      "line": "Find the same demo.",
+      "source": "https://example.org/bag",
+      "note": "Synthetic test only"
+    },
+    {
+      "stage": "test",
+      "video": "example.mp4",
+      "audio": "example.mp4",
+      "video_start": 5,
+      "audio_start": 5,
+      "duration": 1,
+      "line": "Test the first shot.",
+      "source": "https://example.org/bag",
+      "note": "Synthetic test only"
+    }
+  ]
+}

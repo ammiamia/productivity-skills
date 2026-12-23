@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 品牌拆解"
+  short_description: "从真实广告到商品页，拆解一个独立站品牌的卖法并制作英文竖屏视频"
+  default_prompt: "用 $shopify-brand-breakdown 做一期独立站单品牌拆解，交付英文竖屏视频和发布包。"

@@ -19,6 +19,7 @@
 | [page-seo-generator-i18n](skills/page-seo-generator-i18n/SKILL.md) | Localize approved SEO pages while preserving facts, metadata decisions and correct language routes. |
 | [purple-saas-visuals](skills/purple-saas-visuals/SKILL.md) | Create minimal lavender SaaS illustrations with soft white UI cards and restrained depth. |
 | [seo-image-generator](skills/seo-image-generator/SKILL.md) | Plan and create product-page illustrations, choosing editable UI graphics or generated imagery according to the claim. |
+| [shopify-brand-breakdown](skills/shopify-brand-breakdown/SKILL.md) | 单个独立站品牌的广告、商品页和卖点拆解，制作英文竖屏案例视频。 |
 | [viral-product-shorts](skills/viral-product-shorts/SKILL.md) | 最新爆款选品视频，核验商品趋势、锁定原选品、按参考节奏剪辑及验收。 |
 | [shorts-production](skills/shorts-production/SKILL.md) | Produce evidence-backed ecommerce Shorts with verified picks, synchronized presenter audio, subtitles and a publish pack. |
 | [social-ad-breakdown](skills/social-ad-breakdown/SKILL.md) | 筛选近期社媒广告，核验数据并制作带 AI 复刻对照的中文拆解短片、封面和发布稿。 |
