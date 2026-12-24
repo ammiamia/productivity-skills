@@ -1,0 +1,4 @@
+interface:
+  display_name: "面试提问"
+  short_description: "按公司和简历经历逐项提问，追问个人动作、数据归因和岗位迁移"
+  default_prompt: "请用 $interview-questions 根据候选人简历生成一份我能直接照着问的中文面试提纲。"

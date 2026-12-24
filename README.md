@@ -24,6 +24,7 @@
 | [social-ad-breakdown](skills/social-ad-breakdown/SKILL.md) | 筛选近期社媒广告，核验数据并制作带 AI 复刻对照的中文拆解短片、封面和发布稿。 |
 | [shopify-store-thread](skills/shopify-store-thread/SKILL.md) | 独立筛选 Shopify 店铺，用户验证插件截图后，输出两条英文 X 案例串推。 |
 | [social-content-replica](skills/social-content-replica/SKILL.md) | Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original. |
+| [interview-questions](skills/interview-questions/SKILL.md) | 从候选人简历按公司逐项准备面试问题，结合笔试追问实际贡献、数据归因与岗位应用。 |
 | [threads-daily-prompt](skills/threads-daily-prompt/SKILL.md) | Daily topic picks for a Threads column that shares AI image prompts — find 3 trending, reproducible photo-restyle plays from real social posts each morning, save them as inspirations only (never write the post), and report one line per pick. |
 
 ## 选择与边界
