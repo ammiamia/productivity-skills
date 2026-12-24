@@ -32,8 +32,13 @@ def link(s):
 def select(data, today):
     a, b, c, d = [dt.date.fromisoformat(data[k]) for k in
                   ("previous_start", "previous_end", "start", "end")]
-    require(a <= b and b + dt.timedelta(days=1) == c and b-a == d-c,
-            "Need equal consecutive periods")
+    if data.get("comparison") == "week_to_date":
+        require(a.weekday() == 0 and c-a == dt.timedelta(days=7) and
+                0 <= (b-a).days < 7 and b-a == d-c,
+                "Need matching Monday-based periods one week apart")
+    else:
+        require(a <= b and b + dt.timedelta(days=1) == c and b-a == d-c,
+                "Need equal consecutive periods")
     require(1 <= (today-d).days <= 7, "Stale or unfinished period")
     require(data["market"].strip() and data["metric"] in
             ("active_ads", "new_ads", "unique_creatives"), "Check market/metric")
