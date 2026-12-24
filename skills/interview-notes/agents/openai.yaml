@@ -1,0 +1,4 @@
+interface:
+  display_name: "面试纪要"
+  short_description: "从面试逐字稿整理三点结论、候选人信息、分项目问答和反问记录"
+  default_prompt: "请用 $interview-notes 将这份面试记录按固定格式整理成中文面试纪要。"
