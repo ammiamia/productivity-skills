@@ -15,6 +15,8 @@ Configure audience, language, brand, actual product capabilities, approved prese
 6. Watch and listen to the whole cut for sync, repeated sounds, clipped speech, noise, black frames, brand-name errors and inconsistent color. Screenshots and transcripts do not replace listening. Verify complete decoding; retain prior versions and report unperformed checks honestly.
 7. Deliver preview and full-quality MP4, a separately designed vertical cover, recommended title plus alternatives, paste-ready description, evidence dates and a reproducible edit manifest/project. Explain known limitations. Provide a platform-appropriate disclosure checklist based on current requirements when publishing is requested.
 
+For a presenter inset over a demo, keep the crop and position stable. If the face competes with a click or result, fade it out before the action and continue the narration. Recenter any layout that reserved space for the presenter. When shortening pauses, apply one edit map to speech, presenter frames, captions and cues. Check the first and last spoken words after each trim.
+
 The edit manifest should record clip sources, in/out times, speed, audio selection, crop, captions and output settings. Keep evidence and source attribution even when a supplier name is omitted from public copy by editorial preference. Approved timing, presenter and CTA choices remain in force unless changed by the user.
 
 Uploading is separate from producing a publish pack. If upload is authorized, verify the resulting URL before marking the workbench record as published.
