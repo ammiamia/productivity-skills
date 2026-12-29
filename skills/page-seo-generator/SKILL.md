@@ -16,6 +16,12 @@ Collect brand/domain, main keyword, market/language, product facts, actual featu
 
 Deliver content source, rendered preview when requested, evidence/material sources and a report separating automated checks from editorial review. Keyword density, exact brand counts and fixed section counts are project preferences, not ranking guarantees. Publishing requires task authorization.
 
+## Selecting a keyword for a new feature
+
+When the user asks for keyword selection, start with the tool's actual input, result and next user action. Check whether an existing page already serves that intent. Compare candidate queries against both market-specific demand and the tasks supported by ranking pages. Record source, database, date, volume and difficulty when available. Distinguish a measured zero from missing data, and a page's total estimated traffic from a query's volume.
+
+Separate competitors found through product similarity from verified organic rankings. A competitor's heading is evidence of wording, not of search demand. If the user requests one target, recommend one and explain the strongest rejected alternative. When a custom name is chosen, preserve it and describe the task in plain language. After launch, use page-filtered query data and actual conversions to prioritize changes to the title, examples or missing answers.
+
 ## Utility page content
 
 - Match the hero and closing CTA to the working action. If the lookup lives in another tool, name the destination in the button or surrounding copy. Give the user the verified input, action and place to read the result. Make the closing primary CTA reach the working action directly when possible. Use pricing terms such as “free” only when verified for that action.
