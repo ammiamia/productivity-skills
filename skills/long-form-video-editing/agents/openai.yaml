@@ -1,0 +1,4 @@
+interface:
+  display_name: "Long-Form Video Editing"
+  short_description: "Plan, edit and review long-form tutorials and explainers"
+  default_prompt: "Use $long-form-video-editing to plan and edit this long-form tutorial around a single worked example."
