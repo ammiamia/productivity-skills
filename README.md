@@ -22,6 +22,7 @@
 | [seo-image-generator](skills/seo-image-generator/SKILL.md) | Plan and create product-page illustrations, choosing editable UI graphics or generated imagery according to the claim. |
 | [viral-product-shorts](skills/viral-product-shorts/SKILL.md) | 最新爆款选品视频，核验商品趋势、锁定原选品、按参考节奏剪辑及验收。 |
 | [shorts-production](skills/shorts-production/SKILL.md) | Produce evidence-backed ecommerce Shorts with verified picks, synchronized presenter audio, subtitles and a publish pack. |
+| [tiktok-commerce-breakdown](skills/tiktok-commerce-breakdown/SKILL.md) | 核验实物带货原帖，分析参考片切点和中文卡片，制作单品或多品带货拆解。 |
 | [social-ad-breakdown](skills/social-ad-breakdown/SKILL.md) | 筛选近期社媒广告，核验数据并制作带 AI 复刻对照的中文拆解短片、封面和发布稿。 |
 | [shopify-store-thread](skills/shopify-store-thread/SKILL.md) | 独立筛选 Shopify 店铺，用户验证插件截图后，输出两条英文 X 案例串推。 |
 | [social-content-replica](skills/social-content-replica/SKILL.md) | Social marketing replication — save imitable social content as inspirations, replicate it in a benchmark account's tone for your product, keep drafts short and readable, and syndicate one draft across X, Threads, Facebook and Xiaohongshu without touching the original. |
