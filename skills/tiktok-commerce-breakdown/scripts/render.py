@@ -74,18 +74,18 @@ def card_events(cards, total):
                      "l 0 18 b 0 0 0 0 18 0")
             def add(layer, px, py, style, value):
                 events.append(f"Dialogue: {layer},{stamp(a)},{stamp(b)},Main,,0,0,0,,"
-                              rf"{{\an7\pos({px},{py})\bord0\shad0\q2{style}}}" + value + "\n")
+                              rf"{{\an{8 if layer else 7}\pos({px},{py})\bord0\shad0\q2{style}}}" + value + "\n")
             add(0, x, y-h, rf"\1c&H{bg}&\p1", shape)
             for j, line in enumerate(lines):
-                add(1, x+(w-int(widths[j]))//2, y-h+16+j*(size+12), rf"\1c&H{fg}&\fs{size}", line)
+                add(1, 540, y-h+16+j*(size+12), rf"\1c&H{fg}&\fs{size}", line)
             return y-h
-        top = box(c["text"].split("\n"), 1650, 48)
+        top = box(c["text"].split("\n"), 1590, 52)
         if c.get("metrics"):
             if c.get("verified") is not True or not all(c.get(k) for k in ("source","evidence","observed")):
                 raise ValueError("unverified metrics")
             if not isinstance(c["metrics"], list):
                 raise ValueError("metrics must be an array")
-            box(c["metrics"], top-18, 40, True)
+            box(c["metrics"], top-18, 48, True)
     return "".join(events)
 
 

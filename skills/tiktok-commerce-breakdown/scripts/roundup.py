@@ -26,7 +26,11 @@ def build(data, root):
         if not i:
             add(0, 40, data["intro"])
             delay = 43
-        end = delay + [53,37,29][i]
+        default = 72 if item.get("metrics") else [53, 37, 29][i]
+        hold = item.get("title_frames", default)
+        if type(hold) is not int or hold < 23 or delay + hold > n:
+            raise ValueError("invalid title_frames")
+        end = delay + hold
         extra = {k:item[k] for k in ("metrics","verified","source","evidence","observed") if k in item}
         add(delay, end, f"{i+1}. {item['name']}", **extra)
         notes = item["notes"]
