@@ -9,6 +9,8 @@ Turn a verified product workflow into a clear visual story: context, meaningful 
 
 ## Reuse entry points
 
+- For 分功能节点、功能动效 or multi-feature explainers, use [feature nodes](references/feature-launch.md) before choosing pacing. Treat structural and motion references separately.
+
 - For feature launches, repeat releases or screen-recording edits, use [feature-launch.md](references/feature-launch.md) to select proof, capture missing states and optionally build a local rough cut with source mapping and subtitles.
 
 - For rhythmic edits, overlapping UI movement or music cues, use [rhythm.md](references/rhythm.md) to map audio attacks to editable frame positions and preserve reading time.
