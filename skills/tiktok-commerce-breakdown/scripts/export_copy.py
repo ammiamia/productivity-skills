@@ -37,8 +37,10 @@ def export(data, folder):
         blocks.append((track + "s.srt", "".join(lines)))
         notes.append("")
     notes.extend(["## 看成片后填写", "",
-                  "每品记录起止时间、切换前后画面、动作或声音落点、观看理由、可复用拍法。",
-                  "核对封面数字归属、正文时间、结尾问题和素材授权。"])
+                  "视频卡片：核对切点、动作、声音落点和可复用拍法。时间码留在内部。",
+                  "正文逐品回看原广告：哪一幕让人停下？还想看什么？哪一幕给了答案？",
+                  "每品只写一两个有画面的短句。去掉播放量，理由还成立吗？别把重剪归因给原片。",
+                  "核对封面数字归属、公开数字、观看动机和素材授权。"])
     folder.mkdir()
     for name, content in blocks:
         (folder / name).write_text(content, encoding="utf-8-sig")
