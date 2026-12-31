@@ -105,6 +105,9 @@ disproportionately large. Obvious big spenders (e.g. Temu) do not qualify.
 
 ## Multi-platform adaptation
 
+For a Xiaohongshu tutorial carousel, use the account's local style references
+and follow [the image and copy checklist](references/xhs-carousel.md).
+
 One draft can spawn separate drafts for X, Threads, Facebook, 小红书图文版
 and 长文版 — each with its own status, leaving the original untouched. All
 hard constraints carry over: numbers / facts never altered, links masked and
